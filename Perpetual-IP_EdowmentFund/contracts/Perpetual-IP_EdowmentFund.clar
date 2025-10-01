@@ -120,7 +120,6 @@
     (ok true)
   )
 )
-
 ;; Record IP revenue and allocate to creator
 (define-public (record-ip-revenue (ip-id uint) (amount uint))
   (let
