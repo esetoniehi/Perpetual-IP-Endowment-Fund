@@ -164,7 +164,6 @@
     (ok royalty-amount)
   )
 )
-
 ;; Withdraw earnings (for creators)
 (define-public (withdraw-earnings (amount uint))
   (let
