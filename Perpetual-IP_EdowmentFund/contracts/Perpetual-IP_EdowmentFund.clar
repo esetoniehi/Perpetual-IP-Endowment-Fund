@@ -237,7 +237,6 @@
     (ok true)
   )
 )
-
 ;; Reactivate IP (resume earning royalties)
 (define-public (reactivate-ip (ip-id uint))
   (let
