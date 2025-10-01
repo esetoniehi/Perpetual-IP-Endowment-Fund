@@ -186,7 +186,6 @@
     (ok amount)
   )
 )
-
 ;; Add beneficiary to receive fund distributions
 (define-public (add-beneficiary (beneficiary principal) (share-percentage uint))
   (begin
