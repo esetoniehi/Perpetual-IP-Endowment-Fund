@@ -252,7 +252,6 @@
     (ok true)
   )
 )
-
 ;; Update distribution threshold
 (define-public (set-distribution-threshold (new-threshold uint))
   (begin
