@@ -112,7 +112,6 @@
     (ok new-ip-id)
   )
 )
-
 ;; Deposit funds to the endowment (simulating revenue from IP usage)
 (define-public (deposit-to-fund (amount uint))
   (begin
