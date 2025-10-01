@@ -199,7 +199,6 @@
     (ok true)
   )
 )
-
 ;; Distribute funds to beneficiary
 (define-public (distribute-to-beneficiary (beneficiary principal) (amount uint))
   (let
