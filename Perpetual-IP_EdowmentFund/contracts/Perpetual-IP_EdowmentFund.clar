@@ -222,7 +222,6 @@
     (ok amount)
   )
 )
-
 ;; Deactivate IP (stop earning royalties)
 (define-public (deactivate-ip (ip-id uint))
   (let
