@@ -260,7 +260,6 @@
     (ok true)
   )
 )
-
 ;; Update IP royalty percentage (only by creator)
 (define-public (update-royalty-percentage (ip-id uint) (new-percentage uint))
   (let
